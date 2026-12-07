@@ -1,0 +1,409 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:2:1-50:12
+INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:2:1-50:12
+INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:2:1-50:12
+INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:2:1-50:12
+MERGED from [androidx.activity:activity:1.10.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\0b445dfc91ed65c3dd83dd5991441b49\transformed\activity-1.10.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material3:material3-android:1.3.2] C:\Users\BT2\.gradle\caches\8.11.1\transforms\5d8696c473a31245dea7fab319648cb3\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4aab0aa8435ccf7ca4c57b22c025abd8\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\27e1efeaa3b40eceb57ec6fd3f32f857\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\7aa8c850afc549cf4be68e2d3b53da4b\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e47bdbdfd98d1213bf975a368e0d942f\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4b991f27ed6e3e002a5579512f4bd146\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\9c35c665d735fe1d0842f8a0c9d6e429\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\5d3d048b6a439f8e97225f0274aba635\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\a27b0d9902207e86ac0f660b33bd560b\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\639346ac584e4def5cca35c5e586780f\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\db6a792131ae4058bd499b5e8ce2d214\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\a244c81477a987938a8bcfa59b72f7f5\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\dba65c351e83765292a9255a3cea19c4\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\d0c51ccd2d4c479c6fc9775086491e4d\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\eddf3d64786381cc61637a3dd0015ac8\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\786a5f3d3630be4ab7105d076cfa0969\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\3e8cdee4a5b7220cb58784eb4c96f36c\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-session:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f5ee55e3149b415b3ed4f34e0083871c\transformed\media3-session-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-extractor:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\188a93f531dc0a83c00ee699ebd6a294\transformed\media3-extractor-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-container:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\2ce6030edd5eaa277754befc94d00ff1\transformed\media3-container-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-datasource:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\968074aede73e9ea37a3e62385273746\transformed\media3-datasource-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-decoder:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f0e0d044ee695bbb9572ec4b3c42fcaf\transformed\media3-decoder-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-database:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\a2b63492cbc9e4c1faa98202085b859c\transformed\media3-database-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-common:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\12b674ad4093337e751641da95628423\transformed\media3-common-1.6.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-exoplayer:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\56a1162c27d8f2e217daac15735d19b5\transformed\media3-exoplayer-1.6.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media:media:1.7.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f161ee75f407b3ce316d9842ab44a073\transformed\media-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\aa4e24acaf31b26bb1fba1d679d76818\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\09f1f9035e2657e25ac22daff0a70ba0\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e27ab4807eb2319af509e2a5005a7a0b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\8da9de53a768caf04b81a226fa558b6b\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\8b871b984c6f6b6ca3b7cce42ab74f15\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\1ee98b411cf4e8373dbd50e9861bbe23\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4221acf430f601f1c8cf97604b2c5531\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\b91d4e5f421e4099f38d24934b3f4044\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\eeb4fdf839a456a723461f4ee4a43558\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\bd0bdbd6cf75737a9ce10865a4d423c4\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\547e4e6ba03ea7a099584fba51573024\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\b19eebe01c31a3aae47b9743accdadc8\transformed\material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\22fd7219a29c520572e32394bd4b4549\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f9de4be11ef7f517d32983117999e9d8\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\df6a0461bc9d2f6c84957a96d561b16f\transformed\activity-ktx-1.10.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e632999952cf897c48f6e6cabd54b36e\transformed\activity-compose-1.10.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e0dc0c2abe2a3c6fda8a5ca2a91353ab\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f20853e7a7e854e587aa1b5c89c5a05b\transformed\core-ktx-1.15.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\BT2\.gradle\caches\8.11.1\transforms\25025974b67474634dd1c89d7698e36a\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\6548fe1ad7a7bf962d1da6f7ad6a5413\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4cce268ff8ed729d5be3c3ed8c842557\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c36956e9e1289bff191d48eab1411a0b\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c56efd1308f70e1e8003844e4e2c92cb\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\434d2dead7853d4e1a3b151381a6b3ec\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\03f1ac532788e71f454c6a36243cdbad\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\af9a47f0240069f6c2b7da7e19a04a39\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\ea4fd4541bebbf200703e71dcc2f2fec\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\948f22668207f7e328f5ad11df18df77\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:4:5-77
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:4:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:5:5-92
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:5:22-89
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:6:5-77
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:6:22-74
+uses-permission#android.permission.WAKE_LOCK
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:7:5-68
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:7:22-65
+uses-permission#android.permission.READ_MEDIA_AUDIO
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:8:5-75
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:8:22-72
+uses-permission#android.permission.READ_MEDIA_VIDEO
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:9:5-75
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:9:22-72
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:10:5-12:38
+	android:maxSdkVersion
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:12:9-35
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:11:9-64
+application
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:14:5-49:19
+INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:14:5-49:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\eddf3d64786381cc61637a3dd0015ac8\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\eddf3d64786381cc61637a3dd0015ac8\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e27ab4807eb2319af509e2a5005a7a0b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e27ab4807eb2319af509e2a5005a7a0b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4cce268ff8ed729d5be3c3ed8c842557\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4cce268ff8ed729d5be3c3ed8c842557\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c56efd1308f70e1e8003844e4e2c92cb\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c56efd1308f70e1e8003844e4e2c92cb\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:21:9-35
+	android:label
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:18:9-41
+	android:roundIcon
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:20:9-54
+	android:largeHeap
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:19:9-33
+	android:icon
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:17:9-43
+	android:allowBackup
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:16:9-35
+	android:theme
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:22:9-48
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:15:9-40
+activity#com.auraplayer.android.MainActivity
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:24:9-33:20
+	android:label
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:27:13-45
+	android:exported
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:26:13-36
+	android:theme
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:28:13-52
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:25:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:29:13-32:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:30:17-69
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:30:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:31:17-77
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:31:27-74
+activity#com.auraplayer.android.CrashActivity
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:35:9-39:55
+	android:label
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:38:13-45
+	android:exported
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:37:13-37
+	android:theme
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:39:13-52
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:36:13-42
+service#com.auraplayer.android.PlaybackService
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:41:9-48:19
+	android:exported
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:43:13-37
+	android:foregroundServiceType
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:44:13-58
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:42:13-44
+intent-filter#action:name:androidx.media3.session.MediaSessionService
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:45:13-47:29
+action#androidx.media3.session.MediaSessionService
+ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:46:17-86
+	android:name
+		ADDED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml:46:25-83
+uses-sdk
+INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml
+MERGED from [androidx.activity:activity:1.10.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\0b445dfc91ed65c3dd83dd5991441b49\transformed\activity-1.10.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\0b445dfc91ed65c3dd83dd5991441b49\transformed\activity-1.10.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] C:\Users\BT2\.gradle\caches\8.11.1\transforms\5d8696c473a31245dea7fab319648cb3\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] C:\Users\BT2\.gradle\caches\8.11.1\transforms\5d8696c473a31245dea7fab319648cb3\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4aab0aa8435ccf7ca4c57b22c025abd8\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4aab0aa8435ccf7ca4c57b22c025abd8\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\27e1efeaa3b40eceb57ec6fd3f32f857\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\27e1efeaa3b40eceb57ec6fd3f32f857\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\7aa8c850afc549cf4be68e2d3b53da4b\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\7aa8c850afc549cf4be68e2d3b53da4b\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e47bdbdfd98d1213bf975a368e0d942f\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e47bdbdfd98d1213bf975a368e0d942f\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4b991f27ed6e3e002a5579512f4bd146\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4b991f27ed6e3e002a5579512f4bd146\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\9c35c665d735fe1d0842f8a0c9d6e429\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\9c35c665d735fe1d0842f8a0c9d6e429\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\5d3d048b6a439f8e97225f0274aba635\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\5d3d048b6a439f8e97225f0274aba635\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\a27b0d9902207e86ac0f660b33bd560b\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\a27b0d9902207e86ac0f660b33bd560b\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\639346ac584e4def5cca35c5e586780f\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\639346ac584e4def5cca35c5e586780f\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\db6a792131ae4058bd499b5e8ce2d214\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\db6a792131ae4058bd499b5e8ce2d214\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\a244c81477a987938a8bcfa59b72f7f5\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\a244c81477a987938a8bcfa59b72f7f5\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\dba65c351e83765292a9255a3cea19c4\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\dba65c351e83765292a9255a3cea19c4\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\d0c51ccd2d4c479c6fc9775086491e4d\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\d0c51ccd2d4c479c6fc9775086491e4d\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\eddf3d64786381cc61637a3dd0015ac8\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\eddf3d64786381cc61637a3dd0015ac8\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\786a5f3d3630be4ab7105d076cfa0969\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\786a5f3d3630be4ab7105d076cfa0969\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\3e8cdee4a5b7220cb58784eb4c96f36c\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\3e8cdee4a5b7220cb58784eb4c96f36c\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-session:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f5ee55e3149b415b3ed4f34e0083871c\transformed\media3-session-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-session:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f5ee55e3149b415b3ed4f34e0083871c\transformed\media3-session-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\188a93f531dc0a83c00ee699ebd6a294\transformed\media3-extractor-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\188a93f531dc0a83c00ee699ebd6a294\transformed\media3-extractor-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\2ce6030edd5eaa277754befc94d00ff1\transformed\media3-container-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\2ce6030edd5eaa277754befc94d00ff1\transformed\media3-container-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\968074aede73e9ea37a3e62385273746\transformed\media3-datasource-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\968074aede73e9ea37a3e62385273746\transformed\media3-datasource-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f0e0d044ee695bbb9572ec4b3c42fcaf\transformed\media3-decoder-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f0e0d044ee695bbb9572ec4b3c42fcaf\transformed\media3-decoder-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\a2b63492cbc9e4c1faa98202085b859c\transformed\media3-database-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\a2b63492cbc9e4c1faa98202085b859c\transformed\media3-database-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\12b674ad4093337e751641da95628423\transformed\media3-common-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\12b674ad4093337e751641da95628423\transformed\media3-common-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\56a1162c27d8f2e217daac15735d19b5\transformed\media3-exoplayer-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\56a1162c27d8f2e217daac15735d19b5\transformed\media3-exoplayer-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.7.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f161ee75f407b3ce316d9842ab44a073\transformed\media-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.media:media:1.7.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f161ee75f407b3ce316d9842ab44a073\transformed\media-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\aa4e24acaf31b26bb1fba1d679d76818\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\aa4e24acaf31b26bb1fba1d679d76818\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\09f1f9035e2657e25ac22daff0a70ba0\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\09f1f9035e2657e25ac22daff0a70ba0\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e27ab4807eb2319af509e2a5005a7a0b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e27ab4807eb2319af509e2a5005a7a0b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\8da9de53a768caf04b81a226fa558b6b\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\8da9de53a768caf04b81a226fa558b6b\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\8b871b984c6f6b6ca3b7cce42ab74f15\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\8b871b984c6f6b6ca3b7cce42ab74f15\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\1ee98b411cf4e8373dbd50e9861bbe23\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\1ee98b411cf4e8373dbd50e9861bbe23\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4221acf430f601f1c8cf97604b2c5531\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4221acf430f601f1c8cf97604b2c5531\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\b91d4e5f421e4099f38d24934b3f4044\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\b91d4e5f421e4099f38d24934b3f4044\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\eeb4fdf839a456a723461f4ee4a43558\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\eeb4fdf839a456a723461f4ee4a43558\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\bd0bdbd6cf75737a9ce10865a4d423c4\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\bd0bdbd6cf75737a9ce10865a4d423c4\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\547e4e6ba03ea7a099584fba51573024\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\547e4e6ba03ea7a099584fba51573024\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\b19eebe01c31a3aae47b9743accdadc8\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\b19eebe01c31a3aae47b9743accdadc8\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\22fd7219a29c520572e32394bd4b4549\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\22fd7219a29c520572e32394bd4b4549\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f9de4be11ef7f517d32983117999e9d8\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f9de4be11ef7f517d32983117999e9d8\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\df6a0461bc9d2f6c84957a96d561b16f\transformed\activity-ktx-1.10.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\df6a0461bc9d2f6c84957a96d561b16f\transformed\activity-ktx-1.10.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e632999952cf897c48f6e6cabd54b36e\transformed\activity-compose-1.10.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e632999952cf897c48f6e6cabd54b36e\transformed\activity-compose-1.10.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e0dc0c2abe2a3c6fda8a5ca2a91353ab\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e0dc0c2abe2a3c6fda8a5ca2a91353ab\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f20853e7a7e854e587aa1b5c89c5a05b\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\f20853e7a7e854e587aa1b5c89c5a05b\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\BT2\.gradle\caches\8.11.1\transforms\25025974b67474634dd1c89d7698e36a\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\BT2\.gradle\caches\8.11.1\transforms\25025974b67474634dd1c89d7698e36a\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\6548fe1ad7a7bf962d1da6f7ad6a5413\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\6548fe1ad7a7bf962d1da6f7ad6a5413\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4cce268ff8ed729d5be3c3ed8c842557\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4cce268ff8ed729d5be3c3ed8c842557\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c36956e9e1289bff191d48eab1411a0b\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c36956e9e1289bff191d48eab1411a0b\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c56efd1308f70e1e8003844e4e2c92cb\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c56efd1308f70e1e8003844e4e2c92cb\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\434d2dead7853d4e1a3b151381a6b3ec\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\434d2dead7853d4e1a3b151381a6b3ec\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\03f1ac532788e71f454c6a36243cdbad\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\03f1ac532788e71f454c6a36243cdbad\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\af9a47f0240069f6c2b7da7e19a04a39\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\af9a47f0240069f6c2b7da7e19a04a39\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\ea4fd4541bebbf200703e71dcc2f2fec\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\ea4fd4541bebbf200703e71dcc2f2fec\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\948f22668207f7e328f5ad11df18df77\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\948f22668207f7e328f5ad11df18df77\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\eddf3d64786381cc61637a3dd0015ac8\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\eddf3d64786381cc61637a3dd0015ac8\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\BT2\.gradle\caches\8.11.1\transforms\eddf3d64786381cc61637a3dd0015ac8\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.media3:media3-common:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\12b674ad4093337e751641da95628423\transformed\media3-common-1.6.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\56a1162c27d8f2e217daac15735d19b5\transformed\media3-exoplayer-1.6.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\56a1162c27d8f2e217daac15735d19b5\transformed\media3-exoplayer-1.6.1\AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [androidx.media3:media3-common:1.6.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\12b674ad4093337e751641da95628423\transformed\media3-common-1.6.1\AndroidManifest.xml:22:22-76
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e27ab4807eb2319af509e2a5005a7a0b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e27ab4807eb2319af509e2a5005a7a0b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4cce268ff8ed729d5be3c3ed8c842557\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\BT2\.gradle\caches\8.11.1\transforms\4cce268ff8ed729d5be3c3ed8c842557\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+permission#com.auraplayer.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+uses-permission#com.auraplayer.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e27ab4807eb2319af509e2a5005a7a0b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e27ab4807eb2319af509e2a5005a7a0b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\BT2\.gradle\caches\8.11.1\transforms\e27ab4807eb2319af509e2a5005a7a0b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

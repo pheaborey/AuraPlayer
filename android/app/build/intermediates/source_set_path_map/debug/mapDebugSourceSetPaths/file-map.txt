@@ -1,0 +1,55 @@
+com.auraplayer.android.app-runtime-saveable-release-0 C:\Users\BT2\.gradle\caches\8.11.1\transforms\03f1ac532788e71f454c6a36243cdbad\transformed\runtime-saveable-release\res
+com.auraplayer.android.app-graphics-path-1.0.1-1 C:\Users\BT2\.gradle\caches\8.11.1\transforms\09f1f9035e2657e25ac22daff0a70ba0\transformed\graphics-path-1.0.1\res
+com.auraplayer.android.app-activity-1.10.1-2 C:\Users\BT2\.gradle\caches\8.11.1\transforms\0b445dfc91ed65c3dd83dd5991441b49\transformed\activity-1.10.1\res
+com.auraplayer.android.app-emoji2-1.3.0-3 C:\Users\BT2\.gradle\caches\8.11.1\transforms\186579a05a6e9fc73315d7027da07dc7\transformed\emoji2-1.3.0\res
+com.auraplayer.android.app-lifecycle-runtime-release-4 C:\Users\BT2\.gradle\caches\8.11.1\transforms\1ee98b411cf4e8373dbd50e9861bbe23\transformed\lifecycle-runtime-release\res
+com.auraplayer.android.app-material-icons-core-release-5 C:\Users\BT2\.gradle\caches\8.11.1\transforms\22fd7219a29c520572e32394bd4b4549\transformed\material-icons-core-release\res
+com.auraplayer.android.app-animation-core-release-6 C:\Users\BT2\.gradle\caches\8.11.1\transforms\27e1efeaa3b40eceb57ec6fd3f32f857\transformed\animation-core-release\res
+com.auraplayer.android.app-savedstate-1.2.1-7 C:\Users\BT2\.gradle\caches\8.11.1\transforms\3e8cdee4a5b7220cb58784eb4c96f36c\transformed\savedstate-1.2.1\res
+com.auraplayer.android.app-lifecycle-viewmodel-release-8 C:\Users\BT2\.gradle\caches\8.11.1\transforms\4221acf430f601f1c8cf97604b2c5531\transformed\lifecycle-viewmodel-release\res
+com.auraplayer.android.app-runtime-release-9 C:\Users\BT2\.gradle\caches\8.11.1\transforms\434d2dead7853d4e1a3b151381a6b3ec\transformed\runtime-release\res
+com.auraplayer.android.app-material-release-10 C:\Users\BT2\.gradle\caches\8.11.1\transforms\4aab0aa8435ccf7ca4c57b22c025abd8\transformed\material-release\res
+com.auraplayer.android.app-foundation-layout-release-11 C:\Users\BT2\.gradle\caches\8.11.1\transforms\4b991f27ed6e3e002a5579512f4bd146\transformed\foundation-layout-release\res
+com.auraplayer.android.app-startup-runtime-1.1.1-12 C:\Users\BT2\.gradle\caches\8.11.1\transforms\4cce268ff8ed729d5be3c3ed8c842557\transformed\startup-runtime-1.1.1\res
+com.auraplayer.android.app-lifecycle-viewmodel-compose-release-13 C:\Users\BT2\.gradle\caches\8.11.1\transforms\547e4e6ba03ea7a099584fba51573024\transformed\lifecycle-viewmodel-compose-release\res
+com.auraplayer.android.app-profileinstaller-1.4.0-14 C:\Users\BT2\.gradle\caches\8.11.1\transforms\568e59b55ce074c98577878a7b809412\transformed\profileinstaller-1.4.0\res
+com.auraplayer.android.app-media3-exoplayer-1.6.1-15 C:\Users\BT2\.gradle\caches\8.11.1\transforms\56a1162c27d8f2e217daac15735d19b5\transformed\media3-exoplayer-1.6.1\res
+com.auraplayer.android.app-ui-tooling-data-release-16 C:\Users\BT2\.gradle\caches\8.11.1\transforms\5d3d048b6a439f8e97225f0274aba635\transformed\ui-tooling-data-release\res
+com.auraplayer.android.app-material3-release-17 C:\Users\BT2\.gradle\caches\8.11.1\transforms\5d8696c473a31245dea7fab319648cb3\transformed\material3-release\res
+com.auraplayer.android.app-ui-graphics-release-18 C:\Users\BT2\.gradle\caches\8.11.1\transforms\639346ac584e4def5cca35c5e586780f\transformed\ui-graphics-release\res
+com.auraplayer.android.app-savedstate-ktx-1.2.1-19 C:\Users\BT2\.gradle\caches\8.11.1\transforms\786a5f3d3630be4ab7105d076cfa0969\transformed\savedstate-ktx-1.2.1\res
+com.auraplayer.android.app-material-ripple-release-20 C:\Users\BT2\.gradle\caches\8.11.1\transforms\7aa8c850afc549cf4be68e2d3b53da4b\transformed\material-ripple-release\res
+com.auraplayer.android.app-lifecycle-runtime-ktx-release-21 C:\Users\BT2\.gradle\caches\8.11.1\transforms\8b871b984c6f6b6ca3b7cce42ab74f15\transformed\lifecycle-runtime-ktx-release\res
+com.auraplayer.android.app-lifecycle-livedata-core-2.8.7-22 C:\Users\BT2\.gradle\caches\8.11.1\transforms\8da9de53a768caf04b81a226fa558b6b\transformed\lifecycle-livedata-core-2.8.7\res
+com.auraplayer.android.app-core-viewtree-1.0.0-23 C:\Users\BT2\.gradle\caches\8.11.1\transforms\948f22668207f7e328f5ad11df18df77\transformed\core-viewtree-1.0.0\res
+com.auraplayer.android.app-foundation-release-24 C:\Users\BT2\.gradle\caches\8.11.1\transforms\9c35c665d735fe1d0842f8a0c9d6e429\transformed\foundation-release\res
+com.auraplayer.android.app-ui-util-release-25 C:\Users\BT2\.gradle\caches\8.11.1\transforms\a244c81477a987938a8bcfa59b72f7f5\transformed\ui-util-release\res
+com.auraplayer.android.app-ui-unit-release-26 C:\Users\BT2\.gradle\caches\8.11.1\transforms\a27b0d9902207e86ac0f660b33bd560b\transformed\ui-unit-release\res
+com.auraplayer.android.app-core-runtime-2.2.0-27 C:\Users\BT2\.gradle\caches\8.11.1\transforms\af9a47f0240069f6c2b7da7e19a04a39\transformed\core-runtime-2.2.0\res
+com.auraplayer.android.app-material-icons-extended-release-28 C:\Users\BT2\.gradle\caches\8.11.1\transforms\b19eebe01c31a3aae47b9743accdadc8\transformed\material-icons-extended-release\res
+com.auraplayer.android.app-lifecycle-viewmodel-savedstate-2.8.7-29 C:\Users\BT2\.gradle\caches\8.11.1\transforms\b91d4e5f421e4099f38d24934b3f4044\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.auraplayer.android.app-lifecycle-viewmodel-ktx-2.8.7-30 C:\Users\BT2\.gradle\caches\8.11.1\transforms\bd0bdbd6cf75737a9ce10865a4d423c4\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.auraplayer.android.app-core-1.15.0-31 C:\Users\BT2\.gradle\caches\8.11.1\transforms\c0db302b83572bc905964edc9ca3203f\transformed\core-1.15.0\res
+com.auraplayer.android.app-tracing-1.2.0-32 C:\Users\BT2\.gradle\caches\8.11.1\transforms\c36956e9e1289bff191d48eab1411a0b\transformed\tracing-1.2.0\res
+com.auraplayer.android.app-ui-tooling-preview-release-33 C:\Users\BT2\.gradle\caches\8.11.1\transforms\d0c51ccd2d4c479c6fc9775086491e4d\transformed\ui-tooling-preview-release\res
+com.auraplayer.android.app-ui-geometry-release-34 C:\Users\BT2\.gradle\caches\8.11.1\transforms\db6a792131ae4058bd499b5e8ce2d214\transformed\ui-geometry-release\res
+com.auraplayer.android.app-ui-text-release-35 C:\Users\BT2\.gradle\caches\8.11.1\transforms\dba65c351e83765292a9255a3cea19c4\transformed\ui-text-release\res
+com.auraplayer.android.app-activity-ktx-1.10.1-36 C:\Users\BT2\.gradle\caches\8.11.1\transforms\df6a0461bc9d2f6c84957a96d561b16f\transformed\activity-ktx-1.10.1\res
+com.auraplayer.android.app-customview-poolingcontainer-1.0.0-37 C:\Users\BT2\.gradle\caches\8.11.1\transforms\e0dc0c2abe2a3c6fda8a5ca2a91353ab\transformed\customview-poolingcontainer-1.0.0\res
+com.auraplayer.android.app-lifecycle-process-2.8.7-38 C:\Users\BT2\.gradle\caches\8.11.1\transforms\e27ab4807eb2319af509e2a5005a7a0b\transformed\lifecycle-process-2.8.7\res
+com.auraplayer.android.app-animation-release-39 C:\Users\BT2\.gradle\caches\8.11.1\transforms\e47bdbdfd98d1213bf975a368e0d942f\transformed\animation-release\res
+com.auraplayer.android.app-activity-compose-1.10.1-40 C:\Users\BT2\.gradle\caches\8.11.1\transforms\e632999952cf897c48f6e6cabd54b36e\transformed\activity-compose-1.10.1\res
+com.auraplayer.android.app-annotation-experimental-1.4.1-41 C:\Users\BT2\.gradle\caches\8.11.1\transforms\ea4fd4541bebbf200703e71dcc2f2fec\transformed\annotation-experimental-1.4.1\res
+com.auraplayer.android.app-ui-tooling-release-42 C:\Users\BT2\.gradle\caches\8.11.1\transforms\eddf3d64786381cc61637a3dd0015ac8\transformed\ui-tooling-release\res
+com.auraplayer.android.app-lifecycle-runtime-compose-release-43 C:\Users\BT2\.gradle\caches\8.11.1\transforms\eeb4fdf839a456a723461f4ee4a43558\transformed\lifecycle-runtime-compose-release\res
+com.auraplayer.android.app-media-1.7.0-44 C:\Users\BT2\.gradle\caches\8.11.1\transforms\f161ee75f407b3ce316d9842ab44a073\transformed\media-1.7.0\res
+com.auraplayer.android.app-core-ktx-1.15.0-45 C:\Users\BT2\.gradle\caches\8.11.1\transforms\f20853e7a7e854e587aa1b5c89c5a05b\transformed\core-ktx-1.15.0\res
+com.auraplayer.android.app-media3-session-1.6.1-46 C:\Users\BT2\.gradle\caches\8.11.1\transforms\f5ee55e3149b415b3ed4f34e0083871c\transformed\media3-session-1.6.1\res
+com.auraplayer.android.app-ui-release-47 C:\Users\BT2\.gradle\caches\8.11.1\transforms\f9de4be11ef7f517d32983117999e9d8\transformed\ui-release\res
+com.auraplayer.android.app-pngs-48 C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\build\generated\res\pngs\debug
+com.auraplayer.android.app-resValues-49 C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\build\generated\res\resValues\debug
+com.auraplayer.android.app-packageDebugResources-50 C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.auraplayer.android.app-packageDebugResources-51 C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.auraplayer.android.app-debug-52 C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.auraplayer.android.app-debug-53 C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\debug\res
+com.auraplayer.android.app-main-54 C:\Users\BT2\Desktop\AI Projects\AuraPlayer\android\app\src\main\res
